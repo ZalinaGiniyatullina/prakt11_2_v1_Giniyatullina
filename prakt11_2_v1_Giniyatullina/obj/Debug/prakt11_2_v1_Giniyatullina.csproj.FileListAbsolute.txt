@@ -1,0 +1,11 @@
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\bin\Debug\prakt11_2_v1_Giniyatullina.exe.config
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\bin\Debug\prakt11_2_v1_Giniyatullina.exe
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\bin\Debug\prakt11_2_v1_Giniyatullina.pdb
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\obj\Debug\prakt11_2_v1_Giniyatullina.csproj.AssemblyReference.cache
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\obj\Debug\prakt11_2_v1_Giniyatullina.Form1.resources
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\obj\Debug\prakt11_2_v1_Giniyatullina.Properties.Resources.resources
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\obj\Debug\prakt11_2_v1_Giniyatullina.csproj.GenerateResource.cache
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\obj\Debug\prakt11_2_v1_Giniyatullina.csproj.CoreCompileInputs.cache
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\obj\Debug\prakt11_2_v1_Giniyatullina.exe
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\obj\Debug\prakt11_2_v1_Giniyatullina.pdb
+C:\Users\79678\Desktop\дз\Мирош\prakt11_2_v1_Giniyatullina\obj\Debug\prakt11_2_v1_Giniyatullina.exe.config
